@@ -38,3 +38,5 @@ dell13%
 
 We run a webserver at [secret.loraham.org](http://secret.loraham.org/) that displays the current network connectivity and recent packets, as well as graphs of beacon telemetry.
 
+[[images/battery.png]]
+
