@@ -22,11 +22,15 @@ For antennas with UHF or PL-259 connectors, you will also need to buy an appropr
 
 You will need a project box and a solar panel, as well as a solar charging circuit for your repeater.  A nifty way to get both of these at once is to buy a motion-activated outdoor solar light, which can be found from any hardware store and many websites.
 
+[[images/solarlight.jpg]]
+
 ### Batteries
 
 When buying your solar boxes, pay special attention to the battery capacity.  Your repeater won't be of any use to your when the battery is dead, so we strongly recommend getting the largest that you can find.
 
-## Flashing the Arduino Firmware
+## Compiling and Flashing the Firmware
+
+## Wiring the Feather Board
 
 ## Wiring the Antenna
 
