@@ -2,6 +2,8 @@
 
 This is a quick tutorial to teach you how to build a solar powered repeater, known in LoRaHam terminology as a Gateway, for extending the mesh network to your region.  In a typical network, you will place one of these with a 70cm antenna on your roof to bridge devices inside of your home to those of your neighborhood.  If a tower exists in your region, you might aim a 70cm yagi at it to bridge your home to the wider city.
 
+[[images/repeaters/kk4vcz-15-side.jpg]]
+
 ## Bill of Materials
 
 ### Adafruit LoRa Modules, Adapters
@@ -18,21 +20,24 @@ You can choose either a commercial antenna or one of your own.  KK4VCZ has had g
 
 For antennas with UHF or PL-259 connectors, you will also need to buy an appropriate adapter from the SMA connector that will sit at the edge of your box.
 
+[[images/repeaters/kc3bvl-12.jpg]]
+
 ### The Solar Box
 
 You will need a project box and a solar panel, as well as a solar charging circuit for your repeater.  A nifty way to get both of these at once is to buy a motion-activated outdoor solar light, which can be found from any hardware store and many websites.
 
+When buying your solar boxes, pay special attention to the battery capacity.  Your repeater won't be of any use to you when the battery is dead, so we strongly recommend getting the largest that you can find.
+
 [[images/solarlight.jpg]]
-
-### Batteries
-
-When buying your solar boxes, pay special attention to the battery capacity.  Your repeater won't be of any use to your when the battery is dead, so we strongly recommend getting the largest that you can find.
 
 ## Compiling and Flashing the Firmware
 
-## Wiring the Feather Board
+TODO
 
-## Wiring the Antenna
+## Wiring the Feather Board and Antenna
+
+[[images/repeaters/kc3bvl-12-assembly.jpg]]
 
 ## Things to Watch For
 
+[[images/repeaters/kk4vcz-15-tall.jpg]]
