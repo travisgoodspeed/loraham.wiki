@@ -9,34 +9,33 @@ We run a server for the [Finger Protocol](https://en.wikipedia.org/wiki/Finger_p
 You can query this server from a Unix command line like so.
 
 ```
-dell13% finger KK4VCZ-17@loraham.org            
-BEACON KK4VCZ-17 2600mAh AVR32 VCC=3.467 count=1399 uptime=287166836 2016-12-04 17:44:39.214719 +0000 +0000
-BEACON KK4VCZ-17 2600mAh AVR32 VCC=3.467 count=1398 uptime=286756596 2016-12-04 17:39:39.203369 +0000 +0000
-BEACON KK4VCZ-17 2600mAh AVR32 VCC=3.467 count=1397 uptime=286346650 2016-12-04 17:34:39.19925 +0000 +0000
-BEACON KK4VCZ-17 2600mAh AVR32 VCC=3.467 count=1396 uptime=285936997 2016-12-04 17:29:39.187262 +0000 +0000
-BEACON KK4VCZ-17 2600mAh AVR32 VCC=3.467 count=1395 uptime=285527637 2016-12-04 17:24:39.177714 +0000 +0000
-BEACON KK4VCZ-17 2600mAh AVR32 VCC=3.467 count=1394 uptime=285118570 2016-12-04 17:19:29.166042 +0000 +0000
-BEACON KK4VCZ-17 2600mAh AVR32 VCC=3.467 count=1393 uptime=284709797 2016-12-04 17:14:29.172313 +0000 +0000
-BEACON KK4VCZ-17 2600mAh AVR32 VCC=3.467 count=1392 uptime=284301317 2016-12-04 17:09:29.171089 +0000 +0000
-BEACON KK4VCZ-17 2600mAh AVR32 VCC=3.467 count=1391 uptime=283893130 2016-12-04 17:04:29.153933 +0000 +0000
-BEACON KK4VCZ-17 2600mAh AVR32 VCC=3.467 count=1390 uptime=283485236 2016-12-04 16:59:29.162734 +0000 +0000
-dell13% finger BEACON@loraham.org 
-BEACON KK4VCZ-16 VCC=4.099219 count=3961 Solar. No TX on low voltage. RT 2016-12-04 17:46:41.153598 +0000 +0000
-BEACON KK4VCZ-17 2600mAh AVR32 VCC=3.467 count=1399 uptime=287166836 2016-12-04 17:44:39.214719 +0000 +0000
-BEACON KK4VCZ-18 VCC=4.060547 count=3991 uptime=-1959178138 2016-12-04 17:43:01.541842 +0000 +0000
-BEACON KK4VCZ-16 VCC=4.105664 count=3960 Solar. No TX on low voltage. RT 2016-12-04 17:41:43.123887 +0000 +0000
-BEACON KK4VCZ-17 2600mAh AVR32 VCC=3.467 count=1398 uptime=286756596 2016-12-04 17:39:39.203369 +0000 +0000
-BEACON KK4VCZ-18 VCC=4.118555 count=3990 uptime=-1960348377 2016-12-04 17:38:00.596257 +0000 +0000
-BEACON KK4VCZ-16 VCC=4.112109 count=3959 Solar. No TX on low voltage. RT 2016-12-04 17:36:43.812215 +0000 +0000
-BEACON KK4VCZ-17 2600mAh AVR32 VCC=3.467 count=1397 uptime=286346650 2016-12-04 17:34:39.19925 +0000 +0000
-BEACON KK4VCZ-18 VCC=4.150781 count=3989 uptime=-1961518323 2016-12-04 17:33:00.828397 +0000 +0000
-BEACON KK4VCZ-16 VCC=4.105664 count=3958 Solar. No TX on low voltage. RT 2016-12-04 17:31:39.098302 +0000 +0000
-dell13% 
+loraham% finger BEACON@loraham.org
+BEACON KK4VCZ-16 VCC=3.912305 count=11150 Solar. No TX on low voltage. RT
+BEACON KC3BVL-10 monitor 147.570 FM VCC=4.041 count=305 uptime=89439
+BEACON KK4VCZ-01 PocketCHIP Terminal VCC=4.150 count=1595 uptime=934212
+BEACON KK4VCZ-12 M0 8000mAh Solar VCC=3.718 count=1310 uptime=767777
+BEACON KK4VCZ-18 VCC=4.170117 count=4662 uptime=-1107838856
+BEACON KD2JHL-10 VCC=3.912305 count=5446 Solar. No TX on low voltage. RT
+BEACON KK4VCZ-16 VCC=3.918750 count=11151 Solar. No TX on low voltage. RT
+BEACON KK4VCZ-22 VCC=4.105664 count=3282 uptime=1926516
+BEACON KK4VCZ-15 mAh=4400 32U4 VCC=4.041 count=2877 uptime=1688625
+BEACON KC3BVL-10 monitor 147.570 FM VCC=4.041 count=306 uptime=89732
+loraham% finger KK4VCZ-01@loraham.org
+BEACON KK4VCZ-01 PocketCHIP Terminal VCC=4.163 count=1586 uptime=928938
+BEACON KK4VCZ-01 PocketCHIP Terminal VCC=4.157 count=1587 uptime=929524
+BEACON KK4VCZ-01 PocketCHIP Terminal VCC=4.163 count=1588 uptime=930110
+BEACON KK4VCZ-01 PocketCHIP Terminal VCC=4.157 count=1589 uptime=930696
+BEACON KK4VCZ-01 PocketCHIP Terminal VCC=4.157 count=1590 uptime=931282
+BEACON KK4VCZ-01 PocketCHIP Terminal VCC=4.157 count=1591 uptime=931868
+BEACON KK4VCZ-01 PocketCHIP Terminal VCC=4.157 count=1592 uptime=932454
+BEACON KK4VCZ-01 PocketCHIP Terminal VCC=4.157 count=1593 uptime=933040
+BEACON KK4VCZ-01 PocketCHIP Terminal VCC=4.157 count=1594 uptime=933626
+loraham% 
 ```
 
 ## Web Server
 
-We run a webserver at [secret.loraham.org](http://secret.loraham.org/) that displays the current network connectivity and recent packets, as well as graphs of beacon telemetry.
+We run a webserver at [secret.loraham.org](http://secret.loraham.org/) that displays the current network connectivity and recent packets, as well as graphs of beacon telemetry.  A replacement console built with more modern tools is under construction.
 
 [[images/battery.png]]
 
