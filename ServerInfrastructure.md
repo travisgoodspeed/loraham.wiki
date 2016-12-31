@@ -1,10 +1,19 @@
 # Server Infrastructure
 
-While LoRaHam networks are designed to run without depending upon the Internet, some regional networks have been joined to our server for record keeping and experimentation.  You are welcome to access this infrastructure, so long as you do so politely and without creating a burden on our limited resources.
+While LoRaHam networks are designed to run without depending upon the
+Internet, some regional networks have been joined to our server for
+record keeping and experimentation.  You are welcome to access this
+infrastructure, so long as you do so politely and without creating a
+burden on our limited resources.
 
 ## Finger Daemon
 
-We run a server for the [Finger Protocol](https://en.wikipedia.org/wiki/Finger_protocol) as defined by RFC 742.  This server is designed to quickly show you the last ten unique packets that concern a particular callsign, as either the transmitter or the recipient.  Only the packet itself with a timestamp will be shown, and the timezone is always UTC.
+We run a server for the [Finger
+Protocol](https://en.wikipedia.org/wiki/Finger_protocol) as defined by
+RFC 742.  This server is designed to quickly show you the last ten
+unique packets that concern a particular callsign, as either the
+transmitter or the recipient.  Only the packet itself with a timestamp
+will be shown, and the timezone is always UTC.
 
 You can query this server from a Unix command line like so.
 
@@ -35,7 +44,10 @@ loraham%
 
 ## Web Server
 
-We run a webserver at [secret.loraham.org](http://secret.loraham.org/) that displays the current network connectivity and recent packets, as well as graphs of beacon telemetry.  A replacement console built with more modern tools is under construction.
+We run a webserver at [secret.loraham.org](http://secret.loraham.org/)
+that displays the current network connectivity and recent packets, as
+well as graphs of beacon telemetry.  A replacement console built with
+more modern tools is under construction.
 
 [[images/battery.png]]
 
