@@ -84,7 +84,7 @@ is sent to it, and in these cases it might prioritize the packets so
 that the less important ones are dropped.  In general, packets
 should be prioritized in roughly this fashion:
 
-1. The highest priority packets are text messages between human
+The highest priority packets are text messages between human
 operators, whose callsigns have no suffixes.  Never automate the
 sending of packets like this, as it might be confused for live
 traffic.
@@ -93,9 +93,9 @@ traffic.
 KC3BVL KK4VCZ Hey Jim, let's get a beer.
 ```
 
-2. Beacons are sent to the special sign BEACON.  They should be passed
-if possible, but a repeater may drop them if it is low on battery
-power or believes the airspace to be congested.  Beacons should not be
+Beacons are sent to the special sign BEACON.  They should be passed if
+possible, but a repeater may drop them if it is low on battery power
+or believes the airspace to be congested.  Beacons should not be
 transmitted more than once every ten minutes, as they consume not just
 their own battery power, but also that of the repeaters.
 
@@ -105,5 +105,5 @@ BEACON KK4VCZ-21 VCC=3.7 count=1337 Solar powered beacon.
 
 Other packet priorities might be created in the future, in the form of
 special destination addresses.  For example, we might support IP/Port
-pairs for UDP forwarding to the Internet, or we might support some
-form of 
+pairs for UDP forwarding to the Internet.  Please do not make up your own
+special destination types, as they might complicate future parsing.
