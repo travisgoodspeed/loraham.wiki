@@ -9,3 +9,7 @@ German at
 The UK High Altitude Society has also been playing with LoRa.  You'll
 find some of their notes and designs at
 [https://ukhas.org.uk/guides:lora_tracking_guide](https://ukhas.org.uk/guides:lora_tracking_guide).
+
+Operating on ISM-band frequencies, the [Things
+Network](https://www.thethingsnetwork.org/) provides volunteer
+connections from LoRa to the Internet.
